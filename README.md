@@ -70,6 +70,14 @@ wtx pull [SOURCE]      # Bring SOURCE's config into this worktree (default: prim
 
 With the default `WTX_ROOT`, worktrees go in `.worktrees` next to the repo. Thus the repo and all its worktrees are below the same parent folder, and direnv loads the same `.envrc` in each of them.
 
+## Agent skill
+
+`skills/wtx/SKILL.md` teaches a coding agent to use `wtx`. To install it, link the folder into your agent's skills folder:
+
+```bash
+ln -s "$PWD/skills/wtx" ~/.agents/skills/wtx
+```
+
 ## Requirements
 
 - **bash**
